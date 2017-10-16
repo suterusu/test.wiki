@@ -1,6 +1,5 @@
 Welcome to the test wiki! 
-https://suterusu.github.io/test/index.html
+https://suterusu.github.io
 
-https://suterusu.github.io/test/open.html
+https://suterusu.github.io
 
-?mmid=-ZSMQa00240glbjf0
